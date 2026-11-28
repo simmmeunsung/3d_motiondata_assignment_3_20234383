@@ -28,6 +28,4 @@ python "3d_motiondata_assignment_3_심은성_20234383.py" "dance_video.mp4" --ou
 
 [웹페이지에서 바로 재생하기](https://simmmeunsung.github.io/3d_motiondata_assignment_3_20234383/)
 
-[높이 보정 및 스무딩 전후 비교 영상 (MP4)](3d_motiondata_assignment_3_심은성_20234383_comparison.mp4)
-
 왼쪽부터 원본 영상, 추출한 좌표, 높이 보정 결과, 추가 스무딩 결과를 같은 시간에 비교했다. 골격 영상은 3D 좌표를 정면에서 본 모습이다.
