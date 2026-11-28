@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D Motion Data · 비교 영상</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f5f7fa; color: #182b40; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 1280px; margin: 0 auto; padding: 48px 24px; }
+    .label { color: #006cb0; font-size: 13px; font-weight: 700; letter-spacing: .08em; }
+    h1 { margin: 12px 0; font-size: clamp(26px, 4vw, 40px); letter-spacing: -.04em; }
+    .author { margin: 0 0 28px; color: #617184; }
+    video { display: block; width: 100%; aspect-ratio: 1440 / 704; background: #111; border-radius: 12px; box-shadow: 0 12px 36px #162b4015; }
+    .guide { line-height: 1.7; color: #4c5f72; }
+    nav { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 24px; }
+    a { color: #006cb0; text-underline-offset: 4px; }
+    a:focus-visible { outline: 3px solid #006cb0; outline-offset: 5px; }
+    @media (max-width: 600px) { main { padding: 28px 16px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="label">ASSIGNMENT 3</div>
+    <h1>3D 모션 데이터 비교 영상</h1>
+    <p class="author">심은성 · 20234383</p>
+    <video controls playsinline preload="metadata" aria-label="원본 영상, 추출 좌표, 높이 보정, 추가 스무딩의 4분할 비교">
+      <source src="3d_motiondata_assignment_3_심은성_20234383_comparison.mp4" type="video/mp4">
+      브라우저에서 영상을 재생할 수 없으면 아래 MP4 링크를 이용해 주세요.
+    </video>
+    <p class="guide">재생 버튼을 누르면 비교 영상을 볼 수 있습니다.<br>왼쪽부터 원본 영상 → 추출 좌표 → 높이 보정 → 추가 스무딩 순서입니다. 골격 영상은 3D 좌표의 정면 모습입니다.</p>
+    <nav aria-label="관련 링크">
+      <a href="https://github.com/simmmeunsung/3d_motiondata_assignment_3_20234383">GitHub 코드</a>
+      <a href="3d_motiondata_assignment_3_심은성_20234383_comparison.mp4">MP4 영상 열기</a>
+      <a href="https://www.youtube.com/shorts/Ik1o8gNVgUw">원본 영상 출처</a>
+    </nav>
+  </main>
+</body>
+</html>
