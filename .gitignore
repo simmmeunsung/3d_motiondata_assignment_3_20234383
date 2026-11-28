@@ -4,6 +4,7 @@ __pycache__/
 venv/
 results/
 *.mp4
+!3d_motiondata_assignment_3_심은성_20234383_comparison.mp4
 *.zip
 .DS_Store
 Thumbs.db

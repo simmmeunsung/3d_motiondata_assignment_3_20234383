@@ -24,13 +24,11 @@ python "3d_motiondata_assignment_3_심은성_20234383.py" "dance_video.mp4" --ou
 
 코드는 하나의 Python 파일로 구성되어 있다. 실행하면 `results` 폴더에 좌표 데이터, CSV, 분석 JSON, 비교 그래프와 4분할 비교 영상을 저장한다. 분석 예시 프레임은 위 입력 영상에 맞춰 작성했다.
 
-## 처리 과정과 근거
+## 비교 영상
 
-1. 교수님께서 제공하신 `p1_create_raw_keypoints.py`의 `extract_3d_keypoints`와 MediaPipe 설정을 사용했다. 제공 코드의 `smooth_landmarks=True` 설정도 유지했다.
-2. `p1_2_post_processing.py`의 `load_raw_keypoints`, `create_height_corrected_target`, `export_unity_csv`를 사용했다. 양쪽 발의 y좌표 중 작은 값을 기준으로 전체 관절의 높이를 옮기고, 음수 높이를 0으로 제한한다.
-3. 골격 연결은 제공 자료 `utils/viser_test.py`의 `POSE_CONNECTIONS`를 사용했다.
-4. 교수님의 과제 설명(08:13, 20:38~21:41)에 있는 추가 후처리 구현 지시를 근거로 **5프레임 평균을 직접 구현**했다. 구체적인 5프레임 평균식은 제공 코드에 있던 방법이 아니다. 현재 프레임과 앞뒤 최대 2프레임을 평균한 후 제공된 높이 보정을 다시 적용한다. 검출이 누락된 구간을 넘어 평균하거나 누락 프레임을 채우지는 않는다.
-5. 그래프와 비교 영상 생성 코드를 추가하여 같은 프레임의 처리 결과를 비교했다.
+[높이 보정 및 스무딩 전후 비교 영상 (MP4)](3d_motiondata_assignment_3_심은성_20234383_comparison.mp4)
+
+왼쪽부터 원본 영상, 추출한 좌표, 높이 보정 결과, 추가 스무딩 결과를 같은 시간에 비교했다. 골격 영상은 3D 좌표를 정면에서 본 모습이다.
 
 ## 결과
 
